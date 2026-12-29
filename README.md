@@ -30,6 +30,7 @@ This offline analysis after dependency installation recalculates the published e
 Use Python 3.13 and R with the Bioconductor packages listed in the run instructions. The full run downloads 271 distinct Affymetrix CEL files (2.26 GB), verifies their hashes and normalizes three array sets. Allow at least 12 GB free disk and 16 GB RAM. The recorded local run used R 4.6.2, Biobase 2.74.1, oligo 1.78.0, affy 1.92.0, affyio 1.84.0, pd.clariom.d.human 3.14.1, hgu133plus2cdf 2.18.0 and preprocessCore 1.76.0. Use a fresh compatible Bioconductor library. Run the following from the repository root. The [installation script](install.R) checks the array software, including DelayedArray, before installing the two platform databases.
 
 ```sh
+python verify_annotations.py
 Rscript --vanilla install.R
 python reproduce.py
 python build_page.py
@@ -37,6 +38,8 @@ python -m unittest -v
 git diff --exit-code -- docs
 ```
 
+The [annotation check](verify_annotations.py) uses about 1.09 GB of additional public data. It independently regenerates the probe map from GEO, checks the Clariom assignments against Bioconductor and requires byte-for-byte agreement with the fixed map. It can be run separately using Python 3.13 with SQLite deserialization support.
+
 The full workflow rebuilds the original 150-array and secondary 220-array sample sets, verifies the 99 overlapping files through their shared [manifest](inputs.json) and compares all 3,860 retained measurements after reprocessing. Both paths use the [fixed platform map](feature-map.tsv). Downloaded studies and intermediates remain under the ignored work/ folder. The recalculated results are in work/results.json. A rerun rechecks cached downloads. If a data host is unavailable, try again later. Investigate a failed checksum before considering any new release.
 
-The automated job checks the intermediate-data analysis on every push. The full CEL workflow was run locally. It is also available as a manual Windows workflow using Bioconductor. See [sources and decisions](METHODS.md). The original investigators and participants made this secondary analysis possible. Respect the source repositories’ usage conditions. This study is for research only.
+Automated jobs check the intermediate-data analysis and platform annotations on pushes. The full CEL workflow passed both locally and on a [clean Windows runner](https://github.com/synthoryai/s08-psoriasis-rna/actions/runs/52621234500). Run it again through the manual GitHub Actions workflow. See [sources and decisions](METHODS.md). The original investigators and participants made this secondary analysis possible. Respect the source repositories’ usage conditions. This study is for research only.

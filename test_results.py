@@ -10,6 +10,18 @@ evidence = json.loads((ROOT / "docs/evidence.json").read_text())
 
 
 class TestRelease(unittest.TestCase):
+    def test_mapping_decisions(self):
+        from verify_annotations import classify
+
+        def call(names, ids):
+            return list(classify("GPL23126", "example", names, ids))
+
+        self.assertEqual(call({"MCM2"}, {"4171"})[0][4], "1")
+        self.assertEqual(call({"MCM2", "other"}, {"---"})[0][4], "0")
+        self.assertEqual(call({"MCM2"}, {"---"})[0][4], "0")
+        self.assertEqual(call({"other"}, {"4171"})[0][4], "0")
+        self.assertEqual(call({"other"}, {"---"}), [])
+
     def test_render(self):
         html = (ROOT / "docs/index.html").read_text(encoding="utf8")
         self.assertNotIn("@@", html)

@@ -8,6 +8,12 @@
   },
   "GPL570": {
     "source": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
-    "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+    "bytes": 8471521
+  },
+  "database": {
+    "source": "https://bioconductor.statistik.tu-dortmund.de/packages/3.23/data/annotation/src/contrib/clariomdhumantranscriptcluster.db_8.8.0.tar.gz",
+    "bytes": 5265511,
+    "sha256": "b79c7b010111999603659b4c0591a9156a9010abcc843d29be2221d94dd7cbe3"
   }
 }
