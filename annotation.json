@@ -1,0 +1,13 @@
+{
+  "GPL23126": {
+    "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL23126&targ=self&form=text&view=data",
+    "bytes": 1071373135,
+    "full_platform_only_sha256": "9709379f5355aaf5d8c803d991772f1203af554cfcf12a529b58abc3da9fb2db",
+    "selected_features": "feature-map.tsv",
+    "crosscheck": "clariomdhumantranscriptcluster.db_8.8.0"
+  },
+  "GPL570": {
+    "source": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+    "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+  }
+}

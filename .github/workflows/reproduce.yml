@@ -1,0 +1,53 @@
+name: Reproduce analysis
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python reproduce.py --quick
+      - run: python build_page.py
+      - run: python -m unittest -v
+      - run: git diff --exit-code -- docs
+  arrays:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+      - shell: Rscript {0}
+        run: |
+          install.packages("BiocManager", repos="https://cloud.r-project.org")
+          BiocManager::install(c("oligo","affy","affyio","Biobase","hgu133plus2cdf","pd.clariom.d.human","preprocessCore"),ask=FALSE,update=FALSE)
+      - run: python -m pip install -r requirements.txt
+      - run: python reproduce.py
+      - run: python build_page.py
+      - run: python -m unittest -v
+      - run: git diff --exit-code -- docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aggregate-results
+          path: work/results.json

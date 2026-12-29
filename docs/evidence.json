@@ -1,0 +1,1563 @@
+{
+  "extension": {
+    "bad_draws": 0,
+    "baseline_lower": [
+      [
+        1.004783592,
+        0.62168456309
+      ],
+      [
+        0.95671061964,
+        0.59828560507
+      ]
+    ],
+    "estimates": [
+      {
+        "arm": "Secukinumab",
+        "contrast": "B",
+        "df": 32.0,
+        "estimate": 1.3422629825,
+        "high": 1.6715929737,
+        "low": 1.0129329912,
+        "module": "immune",
+        "p": 1.7440842335e-09
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "B",
+        "df": 21.0,
+        "estimate": 1.2486725352,
+        "high": 1.5530563685,
+        "low": 0.9442887019,
+        "module": "immune",
+        "p": 2.8939757488e-08
+      },
+      {
+        "arm": "difference",
+        "contrast": "B",
+        "df": 52.357470274,
+        "estimate": 0.093590447267,
+        "high": 0.53114815257,
+        "low": -0.34396725804,
+        "module": "immune",
+        "p": 0.66958381043
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "B",
+        "df": 32.0,
+        "estimate": 0.84527229055,
+        "high": 1.0688681763,
+        "low": 0.62167640481,
+        "module": "proliferation",
+        "p": 8.8770332815e-09
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "B",
+        "df": 21.0,
+        "estimate": 0.85320134482,
+        "high": 1.1229901843,
+        "low": 0.58341250538,
+        "module": "proliferation",
+        "p": 1.6339069037e-06
+      },
+      {
+        "arm": "difference",
+        "contrast": "B",
+        "df": 46.270088774,
+        "estimate": -0.007929054274,
+        "high": 0.33408839224,
+        "low": -0.34994650078,
+        "module": "proliferation",
+        "p": 0.96298661989
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "B",
+        "df": 32.0,
+        "estimate": 0.49699069191,
+        "high": 0.73015022325,
+        "low": 0.26383116058,
+        "module": "gap",
+        "p": 0.00013286775929
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "B",
+        "df": 21.0,
+        "estimate": 0.39547119037,
+        "high": 0.75336502632,
+        "low": 0.037577354424,
+        "module": "gap",
+        "p": 0.03193810418
+      },
+      {
+        "arm": "difference",
+        "contrast": "B",
+        "df": 38.717761018,
+        "estimate": 0.10151950154,
+        "high": 0.51968124464,
+        "low": -0.31664224156,
+        "module": "gap",
+        "p": 0.62607572377
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "W",
+        "df": 32.0,
+        "estimate": 0.56734949626,
+        "high": 0.86712031482,
+        "low": 0.26757867771,
+        "module": "immune",
+        "p": 0.00052523179845
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "W",
+        "df": 21.0,
+        "estimate": 1.3091873436,
+        "high": 1.6034497067,
+        "low": 1.0149249806,
+        "module": "immune",
+        "p": 7.4201169569e-09
+      },
+      {
+        "arm": "difference",
+        "contrast": "W",
+        "df": 51.476585048,
+        "estimate": -0.74183784736,
+        "high": -0.33206720454,
+        "low": -1.1516084902,
+        "module": "immune",
+        "p": 0.0006447890558
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "W",
+        "df": 32.0,
+        "estimate": 0.071147048305,
+        "high": 0.20485040154,
+        "low": -0.062556304935,
+        "module": "proliferation",
+        "p": 0.28650612565
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "W",
+        "df": 21.0,
+        "estimate": 0.90318986506,
+        "high": 1.123668789,
+        "low": 0.68271094109,
+        "module": "proliferation",
+        "p": 2.9623609828e-08
+      },
+      {
+        "arm": "difference",
+        "contrast": "W",
+        "df": 36.650990811,
+        "estimate": -0.83204281675,
+        "high": -0.57930739131,
+        "low": -1.0847782422,
+        "module": "proliferation",
+        "p": 8.1283892068e-08
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "W",
+        "df": 32.0,
+        "estimate": 0.49620244796,
+        "high": 0.76118435079,
+        "low": 0.23122054513,
+        "module": "gap",
+        "p": 0.00058828020608
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "W",
+        "df": 21.0,
+        "estimate": 0.40599747856,
+        "high": 0.7405450188,
+        "low": 0.071449938322,
+        "module": "gap",
+        "p": 0.019736847822
+      },
+      {
+        "arm": "difference",
+        "contrast": "W",
+        "df": 44.856914596,
+        "estimate": 0.090204969398,
+        "high": 0.50693342574,
+        "low": -0.32652348694,
+        "module": "gap",
+        "p": 0.66492009121
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "F",
+        "df": 32.0,
+        "estimate": 0.41619622688,
+        "high": 0.7347007931,
+        "low": 0.097691660661,
+        "module": "immune",
+        "p": 0.01205835816
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "F",
+        "df": 21.0,
+        "estimate": 1.3614435679,
+        "high": 1.6732265736,
+        "low": 1.0496605622,
+        "module": "immune",
+        "p": 1.019260902e-08
+      },
+      {
+        "arm": "difference",
+        "contrast": "F",
+        "df": 51.525083012,
+        "estimate": -0.94524734102,
+        "high": -0.51045929913,
+        "low": -1.3800353829,
+        "module": "immune",
+        "p": 6.1671592936e-05
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "F",
+        "df": 32.0,
+        "estimate": -0.21161332192,
+        "high": -0.063015575768,
+        "low": -0.36021106807,
+        "module": "proliferation",
+        "p": 0.0066811208205
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "F",
+        "df": 21.0,
+        "estimate": 0.90754111319,
+        "high": 1.1412635102,
+        "low": 0.67381871619,
+        "module": "proliferation",
+        "p": 7.0870932375e-08
+      },
+      {
+        "arm": "difference",
+        "contrast": "F",
+        "df": 37.997647162,
+        "estimate": -1.1191544351,
+        "high": -0.84790864662,
+        "low": -1.3904002236,
+        "module": "proliferation",
+        "p": 3.9517956259e-10
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "F",
+        "df": 32.0,
+        "estimate": 0.6278095488,
+        "high": 0.94794082102,
+        "low": 0.30767827658,
+        "module": "gap",
+        "p": 0.00035555732119
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "F",
+        "df": 21.0,
+        "estimate": 0.45390245471,
+        "high": 0.80445102112,
+        "low": 0.1033538883,
+        "module": "gap",
+        "p": 0.013626899647
+      },
+      {
+        "arm": "difference",
+        "contrast": "F",
+        "df": 49.053547617,
+        "estimate": 0.17390709409,
+        "high": 0.63703155331,
+        "low": -0.28921736513,
+        "module": "gap",
+        "p": 0.454101748
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "change",
+        "df": 32.0,
+        "estimate": -0.7749134862,
+        "high": -0.34790014288,
+        "low": -1.2019268295,
+        "module": "immune",
+        "p": 0.00081478637044
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "change",
+        "df": 21.0,
+        "estimate": 0.060514808425,
+        "high": 0.42746340152,
+        "low": -0.30643378468,
+        "module": "immune",
+        "p": 0.73504044814
+      },
+      {
+        "arm": "difference",
+        "contrast": "change",
+        "df": 52.924681989,
+        "estimate": -0.83542829462,
+        "high": -0.28581466551,
+        "low": -1.3850419237,
+        "module": "immune",
+        "p": 0.0035818542262
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "change",
+        "df": 32.0,
+        "estimate": -0.77412524224,
+        "high": -0.51295336416,
+        "low": -1.0352971203,
+        "module": "proliferation",
+        "p": 9.736569527e-07
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "change",
+        "df": 21.0,
+        "estimate": 0.049988520236,
+        "high": 0.42325826926,
+        "low": -0.32328122879,
+        "module": "proliferation",
+        "p": 0.78335005116
+      },
+      {
+        "arm": "difference",
+        "contrast": "change",
+        "df": 40.909725569,
+        "estimate": -0.82411376248,
+        "high": -0.37860898102,
+        "low": -1.2696185439,
+        "module": "proliferation",
+        "p": 0.00057127990071
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "change",
+        "df": 32.0,
+        "estimate": -0.00078824395424,
+        "high": 0.35659061171,
+        "low": -0.35816709962,
+        "module": "gap",
+        "p": 0.9964432381
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "change",
+        "df": 21.0,
+        "estimate": 0.010526288189,
+        "high": 0.4832112818,
+        "low": -0.46215870542,
+        "module": "gap",
+        "p": 0.96349978899
+      },
+      {
+        "arm": "difference",
+        "contrast": "change",
+        "df": 43.374917632,
+        "estimate": -0.011314532143,
+        "high": 0.56759959721,
+        "low": -0.5902286615,
+        "module": "gap",
+        "p": 0.96874815274
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "fixed_change",
+        "df": 32.0,
+        "estimate": -0.92606675558,
+        "high": -0.57577115067,
+        "low": -1.2763623605,
+        "module": "immune",
+        "p": 6.4808944858e-06
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "fixed_change",
+        "df": 21.0,
+        "estimate": 0.11277103271,
+        "high": 0.43386293492,
+        "low": -0.20832086951,
+        "module": "immune",
+        "p": 0.47322611299
+      },
+      {
+        "arm": "difference",
+        "contrast": "fixed_change",
+        "df": 52.449960723,
+        "estimate": -1.0388377883,
+        "high": -0.57516832338,
+        "low": -1.5025072532,
+        "module": "immune",
+        "p": 3.8718507039e-05
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "fixed_change",
+        "df": 32.0,
+        "estimate": -1.0568856125,
+        "high": -0.84589802889,
+        "low": -1.267873196,
+        "module": "proliferation",
+        "p": 1.3817920056e-11
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "fixed_change",
+        "df": 21.0,
+        "estimate": 0.054339768369,
+        "high": 0.42899981876,
+        "low": -0.32032028203,
+        "module": "proliferation",
+        "p": 0.76590680303
+      },
+      {
+        "arm": "difference",
+        "contrast": "fixed_change",
+        "df": 34.69059681,
+        "estimate": -1.1112253808,
+        "high": -0.68920872532,
+        "low": -1.5332420364,
+        "module": "proliferation",
+        "p": 5.7455643855e-06
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "fixed_change",
+        "df": 32.0,
+        "estimate": 0.13081885689,
+        "high": 0.47074626857,
+        "low": -0.2091085548,
+        "module": "gap",
+        "p": 0.43886265864
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "fixed_change",
+        "df": 21.0,
+        "estimate": 0.058431264338,
+        "high": 0.45189971794,
+        "low": -0.33503718927,
+        "module": "gap",
+        "p": 0.76049458568
+      },
+      {
+        "arm": "difference",
+        "contrast": "fixed_change",
+        "df": 47.513176275,
+        "estimate": 0.072387592548,
+        "high": 0.57977292424,
+        "low": -0.43499773914,
+        "module": "gap",
+        "p": 0.77541431727
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "NL_change",
+        "df": 32.0,
+        "estimate": -0.15115326938,
+        "high": 0.11130194572,
+        "low": -0.41360848449,
+        "module": "immune",
+        "p": 0.24940974514
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "NL_change",
+        "df": 21.0,
+        "estimate": 0.052256224282,
+        "high": 0.43447853203,
+        "low": -0.32996608346,
+        "module": "immune",
+        "p": 0.77895117663
+      },
+      {
+        "arm": "difference",
+        "contrast": "NL_change",
+        "df": 40.322270765,
+        "estimate": -0.20340949367,
+        "high": 0.25012869104,
+        "low": -0.65694767837,
+        "module": "immune",
+        "p": 0.37020513344
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "NL_change",
+        "df": 32.0,
+        "estimate": -0.28276037022,
+        "high": -0.17854204223,
+        "low": -0.38697869822,
+        "module": "proliferation",
+        "p": 4.2923011647e-06
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "NL_change",
+        "df": 21.0,
+        "estimate": 0.0043512481327,
+        "high": 0.18106377279,
+        "low": -0.17236127652,
+        "module": "proliferation",
+        "p": 0.95964454353
+      },
+      {
+        "arm": "difference",
+        "contrast": "NL_change",
+        "df": 35.891348333,
+        "estimate": -0.28711161836,
+        "high": -0.085927246349,
+        "low": -0.48829599036,
+        "module": "proliferation",
+        "p": 0.0064210797634
+      },
+      {
+        "arm": "Secukinumab",
+        "contrast": "NL_change",
+        "df": 32.0,
+        "estimate": 0.13160710084,
+        "high": 0.39053966829,
+        "low": -0.12732546661,
+        "module": "gap",
+        "p": 0.30828609592
+      },
+      {
+        "arm": "Placebo",
+        "contrast": "NL_change",
+        "df": 21.0,
+        "estimate": 0.04790497615,
+        "high": 0.47913435324,
+        "low": -0.38332440094,
+        "module": "gap",
+        "p": 0.81953299452
+      },
+      {
+        "arm": "difference",
+        "contrast": "NL_change",
+        "df": 36.378230728,
+        "estimate": 0.083702124691,
+        "high": 0.57680348961,
+        "low": -0.40939924023,
+        "module": "gap",
+        "p": 0.73272452888
+      }
+    ],
+    "leaveOneOut": [
+      -0.12795864829,
+      0.065156984443
+    ],
+    "ratio_pp": {
+      "Placebo": {
+        "F": {
+          "gap": [
+            2.6623468615,
+            -52.149180337,
+            38.618662421
+          ],
+          "immune": [
+            109.03127357,
+            88.025925699,
+            140.06992853
+          ],
+          "proliferation": [
+            106.36892671,
+            74.66760238,
+            168.04854707
+          ]
+        },
+        "W": {
+          "gap": [
+            -1.012604599,
+            -59.836100301,
+            39.735973439
+          ],
+          "immune": [
+            104.84633134,
+            80.235837715,
+            138.1888242
+          ],
+          "proliferation": [
+            105.85893594,
+            72.649864376,
+            164.50091807
+          ]
+        },
+        "W_minus_F": {
+          "gap": [
+            -3.6749514605,
+            -41.499871861,
+            31.161282551
+          ],
+          "immune": [
+            -4.1849422334,
+            -32.833555377,
+            24.404449288
+          ],
+          "proliferation": [
+            -0.50999077289,
+            -21.195246084,
+            20.395612554
+          ]
+        }
+      },
+      "Secukinumab": {
+        "F": {
+          "gap": [
+            56.04198491,
+            31.816773499,
+            87.276257083
+          ],
+          "immune": [
+            31.007055422,
+            9.9132158467,
+            51.947412779
+          ],
+          "proliferation": [
+            -25.034929488,
+            -50.051549929,
+            -7.4910961542
+          ]
+        },
+        "W": {
+          "gap": [
+            33.851075785,
+            14.677156021,
+            57.320097003
+          ],
+          "immune": [
+            42.268132525,
+            21.355768764,
+            68.909171887
+          ],
+          "proliferation": [
+            8.4170567402,
+            -6.1016120154,
+            25.377956514
+          ]
+        },
+        "W_minus_F": {
+          "gap": [
+            -22.190909125,
+            -47.533341729,
+            -0.35946767253
+          ],
+          "immune": [
+            11.261077103,
+            -6.4741681639,
+            35.908458099
+          ],
+          "proliferation": [
+            33.451986228,
+            18.955294223,
+            58.009455121
+          ]
+        }
+      },
+      "difference": {
+        "F": {
+          "gap": [
+            53.379638048,
+            9.5021347693,
+            115.50771889
+          ],
+          "immune": [
+            -78.024218153,
+            -114.92908003,
+            -48.026117437
+          ],
+          "proliferation": [
+            -131.4038562,
+            -197.08194381,
+            -94.249431427
+          ]
+        },
+        "W": {
+          "gap": [
+            34.863680384,
+            -10.74261924,
+            97.972211247
+          ],
+          "immune": [
+            -62.578198816,
+            -102.06140048,
+            -26.676217047
+          ],
+          "proliferation": [
+            -97.4418792,
+            -157.69097558,
+            -60.161091514
+          ]
+        },
+        "W_minus_F": {
+          "gap": [
+            -18.515957664,
+            -61.334224015,
+            24.823076401
+          ],
+          "immune": [
+            15.446019337,
+            -18.311836244,
+            52.685519053
+          ],
+          "proliferation": [
+            33.961977001,
+            8.4417937042,
+            65.664528201
+          ]
+        }
+      }
+    },
+    "ratios_stable": true,
+    "sensitivity": {
+      "genes": {
+        "CD3D": {
+          "df": 49.580678407,
+          "estimate": -0.29297428846,
+          "high": 0.19019531868,
+          "low": -0.7761438956,
+          "p": 0.22892710598
+        },
+        "CD3E": {
+          "df": 47.588038219,
+          "estimate": 0.0060082837103,
+          "high": 0.55769944864,
+          "low": -0.54568288122,
+          "p": 0.98261767073
+        },
+        "CXCL10": {
+          "df": 52.987218132,
+          "estimate": -2.2193188791,
+          "high": -1.2691909948,
+          "low": -3.1694467635,
+          "p": 1.9910842108e-05
+        },
+        "MCM2": {
+          "df": 33.300171864,
+          "estimate": -0.31889662638,
+          "high": 0.13817045681,
+          "low": -0.77596370957,
+          "p": 0.16519200601
+        },
+        "MKI67": {
+          "df": 44.976540534,
+          "estimate": -1.3210229467,
+          "high": -0.72667499925,
+          "low": -1.9153708942,
+          "p": 5.1369961073e-05
+        },
+        "TOP2A": {
+          "df": 44.071387513,
+          "estimate": -0.83242171435,
+          "high": -0.42187101378,
+          "low": -1.2429724149,
+          "p": 0.00018257164432
+        }
+      },
+      "omitGene": {
+        "CD3D": {
+          "confidence": 0.9916666666666667,
+          "df": 48.365804275,
+          "estimate": -0.28254153522,
+          "high": 0.57071666157,
+          "low": -1.135799732,
+          "p_bonferroni": 1.0,
+          "p_nominal": 0.36681969115
+        },
+        "CD3E": {
+          "confidence": 0.9916666666666667,
+          "df": 48.244085529,
+          "estimate": -0.43203282131,
+          "high": 0.42171641486,
+          "low": -1.2857820575,
+          "p_bonferroni": 1.0,
+          "p_nominal": 0.17020547524
+        },
+        "CXCL10": {
+          "confidence": 0.9916666666666667,
+          "df": 34.122856147,
+          "estimate": 0.6806307601,
+          "high": 1.5111492297,
+          "low": -0.14988770949,
+          "p_bonferroni": 0.16788185490000002,
+          "p_nominal": 0.02798030915
+        },
+        "MCM2": {
+          "confidence": 0.9916666666666667,
+          "df": 42.538406562,
+          "estimate": 0.24129403591,
+          "high": 1.0497000201,
+          "low": -0.56711194827,
+          "p_bonferroni": 1.0,
+          "p_nominal": 0.41342240379
+        },
+        "MKI67": {
+          "confidence": 0.9916666666666667,
+          "df": 46.421634972,
+          "estimate": -0.25976912426,
+          "high": 0.53568093604,
+          "low": -1.0552191846,
+          "p_bonferroni": 1.0,
+          "p_nominal": 0.37274451779
+        },
+        "TOP2A": {
+          "confidence": 0.9916666666666667,
+          "df": 41.190436943,
+          "estimate": -0.015468508077,
+          "high": 0.80194379254,
+          "low": -0.83288080869,
+          "p_bonferroni": 1.0,
+          "p_nominal": 0.9584228448
+        }
+      },
+      "sameDay": {
+        "df": 31.448982966,
+        "estimate": 0.0099089334147,
+        "high": 0.69256649255,
+        "low": -0.67274862572,
+        "n": [
+          27,
+          18
+        ],
+        "p": 0.97658348604
+      }
+    }
+  },
+  "original": {
+    "contrast": "supported",
+    "diagnostics": {
+      "GSE137218": {
+        "cxcl10Share": 0.7762672259,
+        "geneGaps": {
+          "CD3D": 0.43050577517,
+          "CD3E": 0.23062322134,
+          "CXCL10": 2.2938649653,
+          "MCM2": 0.31762401775,
+          "MKI67": 1.2478759042,
+          "TOP2A": 1.2411368248
+        },
+        "indices": "1f64c9a14144cb11f69624e1dc2462d39ea4aae9300e757248e8349e2b8a8462",
+        "omitParticipant": {
+          "maxInvalid": 0,
+          "minimumLower": 0.053655412001,
+          "n": 14,
+          "notClearing": 6,
+          "range": [
+            0.66017635875,
+            0.80567876099
+          ]
+        }
+      },
+      "GSE201827": {
+        "cxcl10Share": 0.57319135229,
+        "geneGaps": {
+          "CD3D": 0.88324870552,
+          "CD3E": 0.74634009344,
+          "CXCL10": 2.188489414,
+          "MCM2": 0.47134650256,
+          "MKI67": 1.2270568405,
+          "TOP2A": 0.71956386216
+        },
+        "indices": "6306ac5d21247bb0e8da5e4dd8ac15d38c7f5efda9a127e121ce75180b3fce3e",
+        "omitParticipant": {
+          "maxInvalid": 0,
+          "minimumLower": 0.24074203264,
+          "n": 36,
+          "notClearing": 0,
+          "range": [
+            0.54162339788,
+            0.62406958203
+          ]
+        },
+        "restrictedOriginal": 0.56311899977
+      }
+    },
+    "estimates": [
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": 0.98499798726,
+        "lower": 0.45620512174,
+        "module": "immune",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "baseline_gap",
+        "upper": 1.5116184096
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": 0.35588420736,
+        "lower": -0.079823735764,
+        "module": "immune",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "signed_residual",
+        "upper": 0.78094562073
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": -0.6291137799,
+        "lower": -0.92818387981,
+        "module": "immune",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "treatment_change",
+        "upper": -0.30804041984
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": 0.93554558225,
+        "lower": 0.67703401623,
+        "module": "proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "baseline_gap",
+        "upper": 1.1537032584
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": -0.36087669894,
+        "lower": -0.55257834527,
+        "module": "proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "signed_residual",
+        "upper": -0.18584951407
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": -1.2964222812,
+        "lower": -1.4563934993,
+        "module": "proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "treatment_change",
+        "upper": -1.1135343033
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": 0.7167609063,
+        "lower": 0.37393738929,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "signed_residual_difference",
+        "upper": 1.0665356371
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": 0.3613045021,
+        "lower": -0.11665350904,
+        "module": "immune",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_residual",
+        "upper": 0.67650935769
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": -0.38573930099,
+        "lower": -0.70342004404,
+        "module": "proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_residual",
+        "upper": -0.18310222909
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": 0.7470438031,
+        "lower": 0.23791078085,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 1.1391571893
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "",
+        "estimate": -0.02443479889,
+        "lower": -0.59377098853,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "absolute_fraction_difference",
+        "upper": 0.42488229015
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "CD3D",
+        "estimate": 0.64869524814,
+        "lower": 0.30596269067,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.92499668089
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "CD3E",
+        "estimate": 0.67260847993,
+        "lower": 0.38017006146,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.91750436573
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": false,
+        "bootstrap_nonpositive_denominators": 1233,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "CXCL10",
+        "estimate": 1.4293148637,
+        "lower": 0.83572370974,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": false,
+        "term": "fractional_difference",
+        "upper": 2.7666559895
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "MKI67",
+        "estimate": 0.79415607262,
+        "lower": 0.4232001206,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 1.1509514187
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "MCM2",
+        "estimate": 0.69969191974,
+        "lower": 0.40584782809,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.94926551242
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE137218",
+        "dropped_gene": "TOP2A",
+        "estimate": 0.7754198374,
+        "lower": 0.46198448875,
+        "module": "immune_minus_proliferation",
+        "n": 14,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 1.0673116834
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 1.2726927377,
+        "lower": 0.82965695643,
+        "module": "immune",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "baseline_gap",
+        "upper": 1.6255095195
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.40815926694,
+        "lower": 0.12152174234,
+        "module": "immune",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "signed_residual",
+        "upper": 0.71119623538
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -0.86453347073,
+        "lower": -1.1838195615,
+        "module": "immune",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "treatment_change",
+        "upper": -0.53595231269
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.80598906839,
+        "lower": 0.51030940022,
+        "module": "proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "baseline_gap",
+        "upper": 1.0520423409
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -0.21767473626,
+        "lower": -0.34830550596,
+        "module": "proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "signed_residual",
+        "upper": -0.085754443386
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -1.0236638047,
+        "lower": -1.2133538873,
+        "module": "proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "treatment_change",
+        "upper": -0.81526143796
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.6258340032,
+        "lower": 0.34480637257,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "signed_residual_difference",
+        "upper": 0.92106308357
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.32070526912,
+        "lower": 0.10461215386,
+        "module": "immune",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_residual",
+        "upper": 0.54038330607
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -0.27007157392,
+        "lower": -0.51479701568,
+        "module": "proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_residual",
+        "upper": -0.096640919171
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.59077684304,
+        "lower": 0.27493379841,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 1.0500343843
+      },
+      {
+        "analysis": "primary",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.050633695201,
+        "lower": -0.29386102574,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "absolute_fraction_difference",
+        "upper": 0.35323457909
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 1.2673341803,
+        "lower": 0.81288753084,
+        "module": "immune",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "baseline_gap",
+        "upper": 1.6307361863
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.40022852176,
+        "lower": 0.10477726788,
+        "module": "immune",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "signed_residual",
+        "upper": 0.70997372798
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -0.86710565858,
+        "lower": -1.197636348,
+        "module": "immune",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "treatment_change",
+        "upper": -0.52951417822
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.99166666667,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.82807759562,
+        "lower": 0.53231028514,
+        "module": "proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "baseline_gap",
+        "upper": 1.0760277089
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -0.2037231464,
+        "lower": -0.33465324346,
+        "module": "proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "signed_residual",
+        "upper": -0.070133744656
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -1.031800742,
+        "lower": -1.2249812546,
+        "module": "proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "treatment_change",
+        "upper": -0.81872101833
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.60395166816,
+        "lower": 0.31983016811,
+        "module": "immune_minus_proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "signed_residual_difference",
+        "upper": 0.9009995323
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.31580346208,
+        "lower": 0.091155038386,
+        "module": "immune",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "fractional_residual",
+        "upper": 0.54144074479
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": -0.24601939175,
+        "lower": -0.47455986535,
+        "module": "proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "fractional_residual",
+        "upper": -0.078198413061
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.56182285383,
+        "lower": 0.32380390216,
+        "module": "immune_minus_proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.86464906224
+      },
+      {
+        "analysis": "same_prefix_only",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "",
+        "estimate": 0.069784070328,
+        "lower": -0.27847438969,
+        "module": "immune_minus_proliferation",
+        "n": 35,
+        "numerical_gate": true,
+        "term": "absolute_fraction_difference",
+        "upper": 0.37351752984
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "CD3D",
+        "estimate": 0.53261863248,
+        "lower": 0.27705392375,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.8549257793
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "CD3E",
+        "estimate": 0.5558401117,
+        "lower": 0.30972105068,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.86710134654
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "CXCL10",
+        "estimate": 0.76137259214,
+        "lower": 0.50572963299,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 1.1070893828
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "MKI67",
+        "estimate": 0.64971959569,
+        "lower": 0.38655154467,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 1.0105527878
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "MCM2",
+        "estimate": 0.56000415788,
+        "lower": 0.32733658454,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.85403662364
+      },
+      {
+        "analysis": "leave_one_gene_out",
+        "baseline_gate": true,
+        "bootstrap_nonpositive_denominators": 0,
+        "ci": 0.95,
+        "cohort": "GSE201827",
+        "dropped_gene": "TOP2A",
+        "estimate": 0.58471656936,
+        "lower": 0.33733599743,
+        "module": "immune_minus_proliferation",
+        "n": 36,
+        "numerical_gate": true,
+        "term": "fractional_difference",
+        "upper": 0.9010618001
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+# S08 analysis specification
+
+## Source population and chronology
+
+The [Aarhus study](https://pubmed.ncbi.nlm.nih.gov/31622687/) was single-arm. [ObePso-S](https://pubmed.ncbi.nlm.nih.gov/36690571/) randomized participants with psoriasis to secukinumab or placebo. These are secondary analyses. The original signed-fraction plan was fixed internally before scoring the selected arrays. A separate baseline analysis shared 72 arrays. After the original results, a second plan specified the complete-case placebo comparison. It reuses 99 arrays and is exploratory with respect to the original claim. This public account is retrospective. It is not the trial’s statistical plan.
+
+[design.tsv](design.tsv) records the study, public GSM accession, recoded participant, assignment and tissue/visit role. Participant codes preserve the original sorting order for reproducible resampling. The roster comes from [GSE137218](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137218) and [GSE201827](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE201827) sample titles and characteristics. We map day 84 to W12, lesional to LS and nonlesional to NL. Untreated control skin and interim Aarhus visits are outside these comparisons. W52 design records identify all trial assignments, including a placebo participant without public baseline or week-12 arrays. No W52 expression enters the analysis.
+
+[design.py](design.py) requires one sample at each relevant role. The original sets use baseline LS and NL and week-12 LS from 14 and 36 treated participants. The follow-up additionally requires week-12 NL. Of the 54 assigned to active treatment and 28 to placebo, 33 and 22 qualify. Missing public data need not imply uncollected biopsies. The [protocol](https://cdn.clinicaltrials.gov/large-docs/94/NCT03055494/Prot_000.pdf#page=19) schedules assessments before crossover dosing and allows early end-of-treatment evaluations. The analysis respects deposited visit labels. Individual timing cannot be verified.
+
+## From CEL files to scores
+
+The [manifest](inputs.json) gives URLs, sizes and SHA-256 values for the union of 271 arrays. [normalize.R](normalize.R) checks platform, dimensions, scan information and the rank added by visit and tissue after accounting for participant and scan day or available filename block. Identifiability checks do not adjust the estimates. Filename suffixes align with tissue among the selected triplets. Processing order is unverified.
+
+The original RMA sets contain 42 Clariom D arrays (oligo, core, pd.clariom.d.human) and 108 U133 Plus 2.0 arrays (affy justRMA, background version 2, hgu133plus2cdf). Repeat RMA jointly for the 220 U133 arrays in the extension. All sets use background correction and normalization. Raw reruns compare every retained probe to the [normalized values](probes/) within 0.000001 log₂ units. Per-array data use public accessions and omit original participant identifiers.
+
+The [locked feature map](feature-map.tsv) contains six included Clariom features and 11 included U133 features across CD3D, CD3E, CXCL10, MKI67, MCM2 and TOP2A. An ambiguous Clariom MCM2 assignment was excluded. [Annotation provenance](annotation.json) identifies the platform sources. The original GPL570 annotation archive and Clariom cross-check package are no longer held locally. The workflow uses the retained selection and reproduces normalization from CEL files. It does not regenerate the annotation decision. Average probes within each gene, then give genes equal weight within the first three (immune) and last three (proliferation).
+
+## Original signed contrast
+
+For a score, let B = LS0 − NL0 and F = LS12 − NL0. The signed fraction is mean(F) / mean(B) within a cohort. Subtract the proliferation fraction from the immune fraction. A negative residual indicates crossing the reference. The absolute sensitivity subtracts the absolute values of those two fractions. Neither statistic measures speed.
+
+Resample participants with all scores and visits together. Use 100,000 draws, NumPy PCG64 seeds 202612211 and 202612212 for Aarhus and ObePso-S and linear percentile interpolation. Four baseline gaps and two primary differences use Bonferroni limits at 1/240 and 239/240. Both baseline lower bounds must exceed 0.25 log₂ per cohort. All observed baseline means must be positive and no more than 1/240 of draws may have a nonpositive denominator. Use valid draws for fractions. With all gates passed, both lower limits above 0.15 support the defined contrast. Either upper limit below 0.15 weakens it. Otherwise the result is inconclusive. Thresholds are study criteria without clinical calibration.
+
+A same-filename-prefix sensitivity retains 35 trial triplets with seed 202612213. Gene omissions retain the original participant resamples. The post hoc participant omissions reset the cohort seed and regenerate 100,000 draws at the reduced sample size. Their intervals diagnose sensitivity to participants and are not further multiplicity-adjusted. CXCL10 contribution divides its mean baseline gap by the sum over the three immune genes.
+
+## Complete-case comparison
+
+Let W = LS12 − NL12. Each person contributes W − B to each score. Form immune minus proliferation within person before subtracting the mean placebo change from the mean treated change. The primary follow-up interval is a two-sided 95% Welch interval. Positive values favor greater proliferation narrowing. Intervals spanning zero are inconclusive. No equivalence margin was defined. Incomplete public sampling and lack of adjustment for the weight randomization strata limit treatment interpretation.
+
+The [results](docs/evidence.json) include 54 t estimates covering B, W, F, change (W − B), fixed_change (F − B), and NL_change (F − W), each for the two scores and their difference within each arm and between arms. The secondary fractions use W or F over mean B with paired resampling within arms (100,000 draws, seed 20261229, active arm first). Require nominal baseline lower limits above 0.25 and at most 1/240 invalid draws across scores and arms. Differences in fractions are in percentage points. Other intervals are nominal 95% except the additional six gene-omission contrasts in the extension, with 99.17% intervals and both nominal and adjusted p-values. The same-day sensitivity requires all four scan dates to agree. These are exploratory checks.
+
+Changing the participant set, normalization and reference are distinct operations. The 36-to-33 restriction retains original normalization. The joint RMA comparison keeps the 33 participants fixed. Only the last comparison changes the reference alone. No linked week-52 outcome is modeled.

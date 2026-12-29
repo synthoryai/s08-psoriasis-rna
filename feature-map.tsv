@@ -1,0 +1,19 @@
+platform	gene	entrez	feature_id	included	mapping_reason
+GPL23126	CD3D	915	TC1100012478.hg.1	1	single concordant assignment
+GPL23126	CD3E	916	TC1100009200.hg.1	1	single concordant assignment
+GPL23126	CXCL10	3627	TC0400011053.hg.1	1	single concordant assignment
+GPL23126	MCM2	4171	TC0300008702.hg.1	1	single concordant assignment
+GPL23126	MCM2	4171	TC0300012319.hg.1	0	ambiguous gene assignment
+GPL23126	MKI67	4288	TC1000012235.hg.1	1	single concordant assignment
+GPL23126	TOP2A	7153	TC1700010618.hg.1	1	single concordant assignment
+GPL570	CD3D	915	213539_at	1	single concordant assignment
+GPL570	CD3E	916	205456_at	1	single concordant assignment
+GPL570	CXCL10	3627	204533_at	1	single concordant assignment
+GPL570	MCM2	4171	202107_s_at	1	single concordant assignment
+GPL570	MKI67	4288	212020_s_at	1	single concordant assignment
+GPL570	MKI67	4288	212021_s_at	1	single concordant assignment
+GPL570	MKI67	4288	212022_s_at	1	single concordant assignment
+GPL570	MKI67	4288	212023_s_at	1	single concordant assignment
+GPL570	TOP2A	7153	201291_s_at	1	single concordant assignment
+GPL570	TOP2A	7153	201292_at	1	single concordant assignment
+GPL570	TOP2A	7153	237469_at	1	single concordant assignment
