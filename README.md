@@ -27,14 +27,10 @@ This offline analysis after dependency installation recalculates the published e
 
 ### Full run
 
-Use Python 3.13 and R with the Bioconductor packages listed in the run instructions. The full run downloads 271 distinct Affymetrix CEL files (2.26 GB), verifies their hashes and normalizes three array sets. Allow at least 12 GB free disk and 16 GB RAM. The recorded local run used R 4.6.2, Biobase 2.74.1, oligo 1.78.0, affy 1.92.0, affyio 1.84.0, pd.clariom.d.human 3.14.1, hgu133plus2cdf 2.18.0 and preprocessCore 1.76.0. Use a fresh compatible Bioconductor library. Run the following in R before attempting the full analysis.
-
-```r
-if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager", repos="https://cloud.r-project.org")
-BiocManager::install(c("Biobase","oligo","affy","affyio","pd.clariom.d.human","hgu133plus2cdf","preprocessCore"),ask=FALSE,update=FALSE)
-```
+Use Python 3.13 and R with the Bioconductor packages listed in the run instructions. The full run downloads 271 distinct Affymetrix CEL files (2.26 GB), verifies their hashes and normalizes three array sets. Allow at least 12 GB free disk and 16 GB RAM. The recorded local run used R 4.6.2, Biobase 2.74.1, oligo 1.78.0, affy 1.92.0, affyio 1.84.0, pd.clariom.d.human 3.14.1, hgu133plus2cdf 2.18.0 and preprocessCore 1.76.0. Use a fresh compatible Bioconductor library. Run the following from the repository root. The [installation script](install.R) checks the array software, including DelayedArray, before installing the two platform databases.
 
 ```sh
+Rscript --vanilla install.R
 python reproduce.py
 python build_page.py
 python -m unittest -v
