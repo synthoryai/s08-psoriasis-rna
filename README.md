@@ -27,19 +27,20 @@ This offline analysis after dependency installation recalculates the published e
 
 ### Full run
 
-Use Python 3.13 and R with the Bioconductor packages listed in the run instructions. The full run downloads 271 distinct Affymetrix CEL files (2.26 GB), verifies their hashes and normalizes three array sets. Allow at least 12 GB free disk and 16 GB RAM. The recorded local run used R 4.6.2, Biobase 2.74.1, oligo 1.78.0, affy 1.92.0, affyio 1.84.0, pd.clariom.d.human 3.14.1, hgu133plus2cdf 2.18.0 and preprocessCore 1.76.0. Use a fresh compatible Bioconductor library. Run the following from the repository root. The [installation script](install.R) checks the array software, including DelayedArray, before installing the two platform databases.
+Run from the repository root with the same Python environment. Allow 12 GB of free disk and 16 GB of RAM. Python retrieves the 271 unique CEL files (2.26 GB) and two [platform designs](layouts.json) (420 MB). The SQLite and serialized array layouts are read as data. No separate runtime or manual conversion is needed.
 
-```sh
-python verify_annotations.py
-Rscript --vanilla install.R
+~~~sh
 python reproduce.py
+python verify_annotations.py
 python build_page.py
 python -m unittest -v
 git diff --exit-code -- docs
-```
+~~~
+
+The terminal displays progress and elapsed time. Use --plain for a line log. Open work/index.html for the recalculated figures, work/estimates.csv for estimates and work/results.json for the complete run. The separate page build regenerates docs/ from the published reference. The 370 entries in the three sets correspond to 271 distinct arrays because 99 are reused. Each full run recomputes normalization from the CEL files even when verified downloads are cached.
 
 The [annotation check](verify_annotations.py) uses about 1.09 GB of additional public data. It independently regenerates the probe map from GEO, checks the Clariom assignments against Bioconductor and requires byte-for-byte agreement with the fixed map. It can be run separately using Python 3.13 with SQLite deserialization support.
 
 The full workflow rebuilds the original 150-array and secondary 220-array sample sets, verifies the 99 overlapping files through their shared [manifest](inputs.json) and compares all 3,860 retained measurements after reprocessing. Both paths use the [fixed platform map](feature-map.tsv). Downloaded studies and intermediates remain under the ignored work/ folder. The recalculated results are in work/results.json. A rerun rechecks cached downloads. If a data host is unavailable, try again later. Investigate a failed checksum before considering any new release.
 
-Automated jobs check the intermediate-data analysis and platform annotations on pushes. The full CEL workflow passed both locally and on a [clean Windows runner](https://github.com/synthoryai/s08-psoriasis-rna/actions/runs/52621234500). Run it again through the manual GitHub Actions workflow. See [sources and decisions](METHODS.md). The original investigators and participants made this secondary analysis possible. Respect the source repositories’ usage conditions. This study is for research only.
+Automated jobs check the intermediate-data analysis and platform annotations on pushes. The [historical Windows run](https://github.com/synthoryai/s08-psoriasis-rna/actions/runs/52621234500) covers the earlier Bioconductor implementation. Use manual dispatch for a full CEL check of the Python revision. Check the revision and job name on each run. See [sources and decisions](METHODS.md). The original investigators and participants made this secondary analysis possible. Respect the source repositories’ usage conditions. This study is for research only.

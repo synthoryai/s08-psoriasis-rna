@@ -1,0 +1,12 @@
+{
+  "GPL23126": {
+    "url": "https://bioconductor.statistik.tu-dortmund.de/packages/3.23/data/annotation/src/contrib/pd.clariom.d.human_3.14.1.tar.gz",
+    "bytes": 415158722,
+    "sha256": "7def6044b894a0ac14408ca318fc43115172f37412c27a79a1f3ba0330d10487"
+  },
+  "GPL570": {
+    "url": "https://bioconductor.statistik.tu-dortmund.de/packages/3.23/data/annotation/src/contrib/hgu133plus2cdf_2.18.0.tar.gz",
+    "bytes": 4353300,
+    "sha256": "29f504f0133a0e18c096c8104999db63fcacdff7e86b8a9035318b4d59ddc90e"
+  }
+}

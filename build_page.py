@@ -45,19 +45,21 @@ def table(head, rows):
     return "".join(lines) + "</tbody></table>"
 
 
-def main():
-    fragments, rows = results()
+def main(output=DOC, evidence=data):
+    fragments, rows = results(evidence)
     doc = (ROOT / "article.html").read_text(encoding="utf8")
     for key, value in fragments.items():
         doc = doc.replace("@@" + key + "@@", value)
     assert "@@" not in doc
-    (DOC / "index.html").write_bytes(doc.encode())
-    with (DOC / "estimates.csv").open("w", encoding="utf8", newline="") as h:
+    if output != DOC:
+        doc = doc.replace('href="evidence.json"', 'href="results.json"')
+    (output / "index.html").write_bytes(doc.encode())
+    with (output / "estimates.csv").open("w", encoding="utf8", newline="") as h:
         w = csv.writer(h, lineterminator="\n")
         w.writerows(rows)
 
 
-def results():
+def results(data=data):
     a = data["original"]["estimates"]
     b = data["extension"]["estimates"]
 

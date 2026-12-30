@@ -1,6 +1,6 @@
 """Download pinned public data and verify before analysis."""
 
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.request import Request, urlopen
 from hashlib import file_digest
@@ -25,7 +25,7 @@ def retrieve(args):
     target, row = args
     if target.exists():
         verify(target, row)
-        return
+        return True
     tmp = target.with_suffix(".part")
     for i in range(5):
         try:
@@ -44,7 +44,7 @@ def retrieve(args):
                 shutil.copyfileobj(response, out, 1024**2)
             verify(tmp, row)
             tmp.replace(target)
-            return
+            return False
         except (OSError, ValueError) as e:
             if i == 4:
                 raise
@@ -52,13 +52,29 @@ def retrieve(args):
             time.sleep(2 ** (i + 1))
 
 
-def fetch():
+def fetch(progress=None):
+    """Verify the CEL files and both layout archives before opening them."""
     WORK.mkdir(exist_ok=True)
-    tasks = [(WORK / row["url"].split("/")[-1], row) for row in INDEX.values()]
+    layouts = json.loads((ROOT / "layouts.json").read_text())
+    files = [*INDEX.values(), *layouts.values()]
+    tasks = [(WORK / row["url"].rsplit("/", 1)[1], row) for row in files]
+    total = sum(row["bytes"] for row in files)
+    amounts = {True: 0, False: 0}
     with ThreadPoolExecutor(4) as pool:
-        for i, _ in enumerate(pool.map(retrieve, tasks), 1):
-            if i % 25 == 0 or i == len(tasks):
-                print(i, "arrays verified", flush=True)
+        futures = {pool.submit(retrieve, item): item[1]["bytes"] for item in tasks}
+        for i, job in enumerate(as_completed(futures), 1):
+            amounts[job.result()] += futures[job]
+            size = sum(amounts.values())
+            if progress:
+                progress.update(size/total, f"{i}/{len(tasks)} files ({size/1e9:.2f} GB)")
+            elif i % 25 == 0 or i == len(tasks):
+                print(i, "files verified", flush=True)
+    if progress:
+        progress.advance(", ".join(
+            f"{amounts[k]/1e9:.2f} GB {label}" for k, label in
+            [(False, "downloaded"), (True, "cached")] if amounts[k]
+        ))
+    return {key: WORK / row["url"].rsplit("/", 1)[1] for key, row in layouts.items()}
 
 
 if __name__ == "__main__":
