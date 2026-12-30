@@ -2,9 +2,9 @@
 
 [Interactive research note](https://synthoryai.github.io/s08-psoriasis-rna/) · [Analysis specification](METHODS.md) · [Estimates](docs/estimates.csv) · [Complete results](docs/evidence.json) · [Reproduction checks](https://github.com/synthoryai/s08-psoriasis-rna/actions)
 
-The immune and proliferation scores retained different fractions of their starting gaps. In the placebo comparison, the two gaps narrowed by almost the same number of log₂ units, with substantial uncertainty about the difference.
+At week 12 the treated groups’ mean immune scores were above their baseline nonlesional reference and proliferation scores were below it. The placebo comparison left the difference in narrowing uncertain.
 
-The original signed immune-minus-proliferation contrasts were +74.7 and +59.1 percentage points. The secondary complete-case treatment contrast was −0.011 log₂ units (95% CI −0.590 to +0.568). Neither equivalence nor preferential narrowing is established. Only 33/54 active and 22/28 placebo participants had complete public arrays.
+The ratios compare group means, with uncertainty about whether the Aarhus immune score remained elevated. The original signed immune-minus-proliferation contrasts were +74.7 and +59.1 percentage points. The secondary complete-case treatment contrast was −0.011 log₂ units (95% CI −0.590 to +0.568). Neither equivalence nor preferential narrowing is established. Only 33/54 active and 22/28 placebo participants had complete public arrays.
 
 ## Reproduction
 
@@ -44,3 +44,24 @@ The [annotation check](verify_annotations.py) uses about 1.09 GB of additional p
 The full workflow rebuilds the original 150-array and secondary 220-array sample sets, verifies the 99 overlapping files through their shared [manifest](inputs.json) and compares all 3,860 retained measurements after reprocessing. Both paths use the [fixed platform map](feature-map.tsv). Downloaded studies and intermediates remain under the ignored work/ folder. The recalculated results are in work/results.json. A rerun rechecks cached downloads. If a data host is unavailable, try again later. Investigate a failed checksum before considering any new release.
 
 Automated jobs check the intermediate-data analysis and platform annotations on pushes. The [historical Windows run](https://github.com/synthoryai/s08-psoriasis-rna/actions/runs/52621234500) covers the earlier Bioconductor implementation. Use manual dispatch for a full CEL check of the Python revision. Check the revision and job name on each run. See [sources and decisions](METHODS.md). The original investigators and participants made this secondary analysis possible. Respect the source repositories’ usage conditions. This study is for research only.
+
+## Full run in PowerShell
+
+The quick mode runs offline after setup. Allow a minute, 1 GB free for outputs and 2 GB RAM. Budget several minutes, 12 GB free and 16 GB RAM for the full 2.68 GB run. The separate annotation check downloads another 1.09 GB. These are planning estimates. No credentials are needed for the study downloads.
+
+```powershell
+git clone https://github.com/synthoryai/s08-psoriasis-rna.git
+Set-Location s08-psoriasis-rna
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe reproduce.py
+.\.venv\Scripts\python.exe verify_annotations.py
+.\.venv\Scripts\python.exe -m unittest -v
+.\.venv\Scripts\python.exe build_page.py
+git diff --exit-code -- docs
+Start-Process .\work\index.html
+```
+
+The terminal shows elapsed time and progress weighted by stage. Use `--plain` for a log. The recalculated report links to local CSV and JSON results. The separate `docs/` build is the public release. Check the revision and any local changes in the run receipt.
+
+The [reference calculation](https://github.com/synthoryai/s08-psoriasis-rna/actions/runs/52643263258) ran at [dfe26dd](https://github.com/synthoryai/s08-psoriasis-rna/tree/dfe26ddbd2dea46b71c7e31d0fb4c5e4922acbbc). For later commits, open [Actions](https://github.com/synthoryai/s08-psoriasis-rna/actions/workflows/reproduce.yml) and verify the full `arrays` job plus annotations at the matching revision.

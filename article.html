@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Psoriasis RNA changes after secukinumab · Synthory</title>
-<meta name="description" content="The immune and proliferation scores retained different fractions of their starting gaps. In the placebo comparison, the two gaps narrowed by almost the same number of log₂ units, with substantial uncertainty about the difference.">
+<meta name="description" content="At week 12 the treated groups’ mean immune scores were above their baseline nonlesional reference and proliferation scores were below it. The placebo comparison left the difference in narrowing uncertain.">
 <style>
 :root{--ink:#202d27;--quiet:#52615b;--green:#215f50;--rust:#994125;--hair:#cbd2c9;--paper:#f8f7f1;--soft:#e9efe9}
 *{box-sizing:border-box}html{scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.59 Arial,sans-serif}
@@ -55,19 +55,29 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 
 .controls{flex-wrap:wrap}.controls[hidden]{display:none}.tracks{background:none}.tracks:before{left:var(--ref)}.series strong{font-weight:600}.panel .num{font-size:14px}.panel{margin:17px 0 8px}.panel[hidden]{display:none}.panel .scale{margin-top:14px}.series{overflow-wrap:anywhere}td{gap:14px}code{word-break:break-word}.panel .note{margin-top:6px}li{margin-bottom:9px}h1{overflow-wrap:anywhere}.muted{color:var(--quiet)}
 @media print{.panel[hidden]{display:block}.panel{break-inside:avoid}.controls{display:none}}@media(max-width:420px){.panel .num{justify-content:space-between}.controls button{padding:8px;font-size:13px}.panel .series{gap:4px}}
+
+.receipt{background:#e8f0eb;border-left:4px solid #21624d;padding:16px;margin:18px 0;font:15px/1.6 system-ui;overflow-wrap:anywhere}
+button:focus-visible,a:focus-visible{outline:3px solid #9d4d22;outline-offset:4px}
+.enlarge{font:600 14px system-ui;color:#215743;background:white;border:1px solid;border-radius:5px;padding:8px 12px;cursor:pointer;margin:8px 0}
+dialog{width:min(1150px,94vw);max-width:94vw;box-sizing:border-box;background:#fffefa;color:inherit;border:1px solid #bccec2;padding:clamp(12px,3vw,32px);max-height:92vh;overflow:auto}
+dialog::backdrop{background:#112d25ab}
+dialog figure{min-width:700px;font-size:18px;margin:12px 0}
+dialog .close{position:sticky;left:0;top:0;z-index:4}
+dialog .num,dialog .series,dialog .note{font-size:16px}
+@media print{.enlarge,dialog,.controls{display:none!important}.panel[hidden],#donor[hidden],#plex[hidden]{display:block!important}#plex:before{content:"By plex";font-weight:bold}#donor:before{content:"By donor";font-weight:bold}figure{break-inside:auto}body{print-color-adjust:exact}.receipt{font-size:9pt}}
 </style></head>
 <body>
 <header><strong>Synthory</strong><a href="https://github.com/synthoryai/s08-psoriasis-rna">View on GitHub ↗</a></header>
 <main>
 <div class="eyebrow">Research note · Dermatology · Treatment comparison · S08</div>
 <h1>Psoriasis RNA changes after secukinumab</h1>
-<p class="intro">The immune and proliferation scores retained different fractions of their starting gaps. In the placebo comparison, the two gaps narrowed by almost the same number of log₂ units, with substantial uncertainty about the difference.</p>
+<p class="intro">At week 12 the treated groups’ mean immune scores were above their baseline nonlesional reference and proliferation scores were below it. The placebo comparison left the difference in narrowing uncertain.</p>
 <nav aria-label="Article sections"><a href="#results">Estimates</a><a href="#checks">Sensitivity analyses</a><a href="#methods">Methods</a><a href="#reproduce">Reproduce</a><a href="#sources">Sources</a></nav>
 <section class="abstract"><h2>Abstract</h2>
-<p><strong>Question</strong>At the visit labelled week 12, did the two scores retain different signed fractions of their starting gaps? Were they also different in absolute distance from nonlesional skin?</p>
-<p><strong>Methods</strong>The original analysis measured the fraction of the baseline lesion gap remaining in two treated cohorts. A secondary analysis used both arms of <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S</a>, with contemporaneous nonlesional skin at both visits.</p>
-<p><strong>Results</strong>The signed fractions differed by +74.7 percentage points in Aarhus and +59.1 in ObePso-S. Among 33 secukinumab and 22 placebo participants with complete public arrays, the treatment contrasts were −0.835 log₂ units for immune RNA and −0.824 for proliferation. Their difference was −0.011 (95% CI −0.590 to +0.568).</p>
-<p><strong>Conclusion</strong>The signed fractional difference recurred. Neither absolute distance nor the placebo comparison established preferential narrowing. The interval also allows meaningful differences in either direction.</p></section>
+<p><strong>Question</strong>At the visit labelled week 12, did the two scores retain different signed fractions of their starting gaps? Did the magnitudes of those group-level fractions differ when we ignored the sign?</p>
+<p><strong>Methods</strong>The original analysis measured the fraction of the baseline lesion gap remaining in 14 <a href="https://pubmed.ncbi.nlm.nih.gov/31622687/">Aarhus</a> and 36 <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S</a> participants on treatment. A secondary analysis used both arms of <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S</a>, with contemporaneous nonlesional skin at both visits.</p>
+<p><strong>Results</strong>The signed fractions differed by +74.7 percentage points in Aarhus (99.17% CI +23.8 to +113.9) and +59.1 in ObePso-S (+27.5 to +105.0). Among 33 secukinumab and 22 placebo participants with complete public arrays, the treatment contrasts were −0.835 log₂ units for immune RNA and −0.824 for proliferation. Their difference was −0.011 (95% CI −0.590 to +0.568).</p>
+<p><strong>Conclusion</strong>The signed fractional difference recurred. Neither the magnitude comparison nor the placebo comparison established preferential narrowing. The interval also allows meaningful differences in either direction.</p></section>
 <div class="links"><a href="estimates.csv">Estimates · CSV</a><a href="evidence.json">Results · JSON</a><a href="https://github.com/synthoryai/s08-psoriasis-rna/actions">Reproduction runs ↗</a></div>
 <section id="results"><h2>Two ways to measure change</h2>
 <p>A lesion gap is the difference between lesional and nonlesional skin in a participant. A positive signed fraction means a score remained above the original nonlesional reference. A negative fraction means it crossed below that reference.</p>
@@ -77,7 +87,7 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 <h3>Fractions of the starting gap remaining</h3>
 @@FRAC@@
 <p class="note">Each fraction divides the mean week-12 lesion signal above baseline nonlesional skin by the mean baseline gap. We subtract the proliferation fraction from the immune fraction. Differences are in percentage points (pp).</p>
-<p>The original decision required both lower confidence limits to exceed +15 points after the baseline checks. Both did. The Aarhus immune fraction was +36.1% (nominal 95% CI −11.7% to +67.7%), so continued elevation in both cohorts remains uncertain. Taking absolute values before subtraction gave −2.4 points (95% CI −59.4 to +42.5) and +5.1 (−29.4 to +35.3). A score can overshoot its reference while ending just as far from it as another score.</p>
+<p>The original decision required both lower confidence limits to exceed +15 points after the baseline checks. Both did. The Aarhus immune fraction was +36.1% (nominal 95% CI −11.7% to +67.7%), so continued elevation in both cohorts remains uncertain. The proliferation fractions were −38.6% and −27.0% relative to baseline nonlesional skin. Taking the magnitudes of the two group fractions before subtraction gave −2.4 points (95% CI −59.4 to +42.5) and +5.1 (−29.4 to +35.3). This compares magnitudes of ratios of group means. It cannot measure an individual’s distance from nonlesional skin.</p>
 <h3>Changes against placebo in ObePso-S</h3>
 @@ARMS@@
 <p class="note">Changes use week-12 minus baseline lesion gaps, with each visit’s nonlesional reference. Treatment contrasts subtract placebo from secukinumab. The final row compares these contrasts within the paired score structure. All values are in log₂ units.</p>
@@ -94,14 +104,19 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 <p>For the placebo comparison, restricting to participants with all four arrays scanned on the same day gave +0.010 (95% CI −0.673 to +0.693, 27 versus 18). Filename numbering tracks tissue in the selected triplets. Filenames cannot establish processing order. A common tissue-specific additive offset would cancel in the change of gaps but could affect the fractional analysis.</p></section>
 <section id="methods"><h2>Methods and scope</h2>
 <p>We averaged gene-level log₂ expression for CD3D, CD3E and CXCL10 to form the immune score and for MKI67, MCM2 and TOP2A to form the proliferation score. Multiple probes for the same gene were averaged first. These are bulk-tissue summaries. Changes in cell mixtures and changes within cells remain possible.</p>
-<p>We normalized 42 Aarhus and 108 ObePso-S arrays separately using robust multi-array average (RMA). The original analysis included baseline nonlesional, baseline lesional and week-12 lesional skin. It used 100,000 participant-level bootstrap draws per cohort, retaining the paired measurements. A Bonferroni correction covered four starting gaps and two signed differences. Each starting gap needed a lower bound above 0.25 log₂ units and at most 1/240 of draws could have a nonpositive denominator in either score. The +15-point margin is a study criterion without clinical validation. Other intervals are nominal unless specified.</p>
-<p>The secondary comparison normalized 220 ObePso-S arrays together, including 99 used before. Each participant contributed paired changes in both scores. The <a href="https://cdn.clinicaltrials.gov/large-docs/94/NCT03055494/Prot_000.pdf#page=19">trial protocol</a> scheduled assessments before crossover dosing and allowed early end-of-treatment assessments. We used the GEO visit labels. Individual timestamps and the reasons for missing arrays were unavailable.</p>
-<p>Earlier <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S analyses</a> examined tissue, visit, treatment and clinical response. The present six-gene analysis tests a narrower contrast. It cannot establish speed of recovery or predict an individual’s later clinical response. See the <a href="https://github.com/synthoryai/s08-psoriasis-rna/blob/main/METHODS.md">analysis specification</a>.</p></section><section id="reproduce"><h2>Reproduce the analysis</h2>
-<p>Use 64-bit Python 3.13. The full run downloads 271 distinct Affymetrix CEL files (2.26 GB) and two platform designs (420 MB), verifies their hashes and normalizes three array sets in Python. The full workflow verifies the public downloads and recalculates the estimates. For an offline check after installing Python dependencies, add <code>--quick</code> to the reproduction command to start from the included normalized probe values.</p>
+<p>We normalized 42 Aarhus and 108 ObePso-S arrays separately using <a href="https://pubmed.ncbi.nlm.nih.gov/12925520/">robust multi-array average (RMA)</a>. The original analysis included baseline nonlesional, baseline lesional and week-12 lesional skin. It used 100,000 participant-level bootstrap draws per cohort, retaining the paired measurements. A Bonferroni correction covered four starting gaps and two signed differences. Each starting gap needed a lower bound above 0.25 log₂ units and at most 1/240 of draws could have a nonpositive denominator in either score. The +15-point margin is a study criterion without clinical validation. Other intervals are nominal unless specified.</p>
+<p>The secondary comparison normalized 220 ObePso-S arrays together, including 99 used before from 33 of the original 36 treated participants. Each participant contributed paired changes in both scores. The <a href="https://cdn.clinicaltrials.gov/large-docs/94/NCT03055494/Prot_000.pdf#page=19">trial protocol</a> allowed early end-of-treatment assessments and scheduled <a href="https://cdn.clinicaltrials.gov/large-docs/94/NCT03055494/Prot_000.pdf#page=30">assessments before dosing</a>. We used the GEO visit labels. Individual timestamps and the reasons for missing arrays were unavailable.</p>
+<p>Earlier <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S analyses</a> examined tissue, visit, treatment and clinical response. We fixed the signed-fraction plan internally before scoring. The later placebo comparison is exploratory. This retrospective account is separate from the trial’s analysis plan. It cannot establish speed of recovery or predict an individual’s later clinical response. A new cohort could test a prespecified score and margin with paired lesional and nonlesional samples at both visits before dosing, accounting for weight strata and missing visits. See the <a href="https://github.com/synthoryai/s08-psoriasis-rna/blob/main/METHODS.md">analysis specification</a>.</p></section><section id="reproduce"><h2>Reproduce the analysis</h2>
+<p class="note provenance">The <a href="https://github.com/synthoryai/s08-psoriasis-rna/actions/runs/52643263258">reference run</a> checked the numerical results at <a href="https://github.com/synthoryai/s08-psoriasis-rna/tree/dfe26ddbd2dea46b71c7e31d0fb4c5e4922acbbc">dfe26dd</a>. For the current revision, check <a href="https://github.com/synthoryai/s08-psoriasis-rna/actions/workflows/reproduce.yml">Actions</a> for a successful <code>arrays</code> job and its separate annotation check. Reproducing the calculation uses the same observations. Independent replication requires new participants.</p>
+<p>Use 64-bit Python 3.13. The full run downloads 271 distinct Affymetrix CEL files (2.26 GB) and two platform designs (420 MB), verifies their hashes and normalizes three array sets in Python. The verifier checks the frozen participant and visit map against the CEL accessions. It cannot independently recover visit timestamps or participant identities. For an offline check after installing Python dependencies, add <code>--quick</code> to the reproduction command to start from the included normalized probe values.</p>
+<p class="note">Commands below use a POSIX shell. See the <a href="https://github.com/synthoryai/s08-psoriasis-rna/blob/main/README.md">PowerShell instructions</a> for Windows.</p>
 <pre><code>git clone https://github.com/synthoryai/s08-psoriasis-rna.git
 cd s08-psoriasis-rna
+python -m venv .venv
+. .venv/bin/activate
 python -m pip install -r requirements.txt
 python reproduce.py
+python verify_annotations.py
 python build_page.py
 python -m unittest -v</code></pre>
 <div class="links evidence"><a href="https://github.com/synthoryai/s08-psoriasis-rna/blob/main/README.md">Run instructions</a><a href="https://github.com/synthoryai/s08-psoriasis-rna/blob/main/inputs.json">Public inputs</a><a href="https://github.com/synthoryai/s08-psoriasis-rna/blob/main/METHODS.md">Methods and decisions</a><a href="https://github.com/synthoryai/s08-psoriasis-rna/actions">Automated checks</a><a href="estimates.csv">Estimates · CSV</a><a href="evidence.json">Results · JSON</a></div></section>
@@ -123,5 +138,31 @@ function show(id){
 }
 group.hidden=false;show(views[0].id);
 group.addEventListener('click',e=>{if(e.target.dataset.view)show(e.target.dataset.view)});
+</script>
+<script>
+(() => {
+ const chart=document.querySelector('figure');
+ if(!chart || typeof HTMLDialogElement==='undefined')return;
+ const open=document.createElement('button');
+ open.className='enlarge'; open.type='button'; open.textContent='Enlarge figure';
+ const modal=document.createElement('dialog');
+ modal.setAttribute('aria-label','Enlarged figure');
+ const close=open.cloneNode();close.classList.add('close');close.textContent='Close figure';
+ chart.after(open);document.body.append(modal);
+ open.onclick=()=>{
+  const copy=chart.cloneNode(true);
+  copy.querySelectorAll('.controls,[hidden]').forEach(el=>el.remove());
+  const selected=chart.querySelector('[aria-pressed=true]');
+  for(const el of [copy,...copy.querySelectorAll('[id]')])if(el.id)el.id='large-'+el.id;
+  for(const el of [copy,...copy.querySelectorAll('[aria-labelledby]')]){
+   if(el.hasAttribute('aria-labelledby'))el.setAttribute('aria-labelledby',el.getAttribute('aria-labelledby').split(' ').map(id=>'large-'+id).join(' '));
+  }
+  modal.replaceChildren(close);
+  if(selected)modal.append(' '+selected.textContent);
+  modal.append(copy);modal.showModal();modal.scrollTo(0,0);close.focus();
+ };
+ close.onclick=()=>modal.close();
+ modal.onclose=()=>{modal.replaceChildren();open.focus()};
+})();
 </script>
 </body></html>

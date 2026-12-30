@@ -84,7 +84,8 @@ def results(data=data):
 
     steps = []
     fractions = []
-    for key, label, n in [("GSE137218", "Aarhus", 14), ("GSE201827", "ObePso-S", 36)]:
+    for key, label in [("GSE137218", "Aarhus"), ("GSE201827", "ObePso-S")]:
+        (n,) = {row["n"] for row in a if row["cohort"] == key and row["analysis"] == "primary"}
         for term, type_, name in [
             ("fractional_difference", "primary", "signed"),
             ("absolute_fraction_difference", "secondary", "absolute"),
@@ -103,10 +104,15 @@ def results(data=data):
             ]
         )
     names = {"immune": "Immune", "proliferation": "Proliferation", "gap": "Difference"}
+    # Single-arm t intervals have df = participants minus one.
+    sizes = []
+    for arm in ("Secukinumab", "Placebo"):
+        (df,) = {row["df"] for row in b if row["arm"] == arm}
+        sizes.append(int(df) + 1)
     additive = [
         (
             label,
-            "33 vs 22 participants",
+            f"{sizes[0]} vs {sizes[1]} participants",
             treatment(k, "difference"),
             "secondary" if k == "gap" else "primary",
         )
@@ -114,7 +120,7 @@ def results(data=data):
     ]
     charts = panel(
         "fractions",
-        "Immune minus proliferation in percentage points. Signed intervals use 99.17% coverage and absolute-distance intervals use nominal 95%. Dashed lines mark +15 for signed contrasts and zero for absolute distances.",
+        "Immune minus proliferation in percentage points. Signed intervals use 99.17% coverage and fraction-magnitude intervals use nominal 95%. Dashed lines mark +15 for signed contrasts and zero for differences in magnitude.",
         [-60, -15, 30, 75, 120],
         15,
         steps,

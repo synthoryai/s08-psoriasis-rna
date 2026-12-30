@@ -41,7 +41,7 @@ class TestRelease(unittest.TestCase):
     def test_change_detection(self):
         with self.assertRaises(ValueError):
             compare({"mean": 0.5}, {"mean": 0.4})
-        with self.assertRaises(AssertionError):
+        with self.assertRaisesRegex(ValueError, "results.n"):
             compare({"n": 17}, {"n": 18})
         with tempfile.TemporaryDirectory() as directory:
             f = ROOT.__class__(directory) / "example"
