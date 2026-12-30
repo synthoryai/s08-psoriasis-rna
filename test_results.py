@@ -22,6 +22,20 @@ class TestRelease(unittest.TestCase):
         self.assertEqual(call({"other"}, {"4171"})[0][4], "0")
         self.assertEqual(call({"other"}, {"---"}), [])
 
+    def test_claim_scope(self):
+        page = (ROOT / "docs/index.html").read_text(encoding="utf8")
+        intro = re.search(r'<p class="intro">(.*?)</p>', page)[1]
+        self.assertIn("signed fractions", intro)
+        self.assertIn("remain unresolved", intro)
+        self.assertIn(intro, (ROOT / "README.md").read_text(encoding="utf8"))
+        self.assertIn(f'<meta name="description" content="{intro}">', page)
+        for tag in ['property="og:description"', 'name="twitter:description"']:
+            summary = re.search(r'<meta ' + tag + r' content="([^"]+)"', page)[1]
+            self.assertIn("−0.011 log₂ units (95% CI −0.590 to +0.568)", summary)
+        abstract = page.split('<section class="abstract">', 1)[1].split("</section>", 1)[0]
+        self.assertIn("+36.1% (nominal 95% CI −11.7% to +67.7%)", abstract)
+        self.assertIn("77.6%", abstract)
+
     def test_render(self):
         html = (ROOT / "docs/index.html").read_text(encoding="utf8")
         self.assertNotIn("@@", html)

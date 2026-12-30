@@ -1,10 +1,12 @@
-# Psoriasis RNA changes after secukinumab
+# Psoriasis RNA at week 12 after starting secukinumab
 
 [Interactive research note](https://synthoryai.github.io/s08-psoriasis-rna/) · [Analysis specification](METHODS.md) · [Estimates](docs/estimates.csv) · [Complete results](docs/evidence.json) · [Reproduction checks](https://github.com/synthoryai/s08-psoriasis-rna/actions)
 
-At week 12 the treated groups’ mean immune scores were above their baseline nonlesional reference and proliferation scores were below it. The placebo comparison left the difference in narrowing uncertain.
+At week 12, the immune and proliferation RNA scores retained different signed fractions of their original gaps in both treated groups. Persistent immune activation and different recovery rates remain unresolved.
 
-The ratios compare group means, with uncertainty about whether the Aarhus immune score remained elevated. The original signed immune-minus-proliferation contrasts were +74.7 and +59.1 percentage points. The secondary complete-case treatment contrast was −0.011 log₂ units (95% CI −0.590 to +0.568). Neither equivalence nor preferential narrowing is established. Only 33/54 active and 22/28 placebo participants had complete public arrays.
+The original signed immune-minus-proliferation differences were +74.7 percentage points in Aarhus and +59.1 in ObePso-S. The ratios compare group means. In Aarhus the immune fraction was +36.1% (nominal 95% CI −11.7% to +67.7%). CXCL10 contributed 77.6% of that cohort’s baseline immune gap. Bulk RNA cannot identify its cellular source.
+
+Different starting gaps can leave different fractions after similar additive changes. This exploratory interpretation is separate from the original decision. The secondary complete-case treatment contrast was −0.011 log₂ units (95% CI −0.590 to +0.568). Neither equivalence nor preferential narrowing is established. Only 33/54 active and 22/28 placebo participants had complete public arrays.
 
 ## Reproduction
 

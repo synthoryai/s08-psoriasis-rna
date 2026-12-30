@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Psoriasis RNA changes after secukinumab · Synthory</title>
-<meta name="description" content="At week 12 the treated groups’ mean immune scores were above their baseline nonlesional reference and proliferation scores were below it. The placebo comparison left the difference in narrowing uncertain.">
+<title>Psoriasis RNA at week 12 after starting secukinumab · Synthory</title>
+<meta name="description" content="At week 12, the immune and proliferation RNA scores retained different signed fractions of their original gaps in both treated groups. Persistent immune activation and different recovery rates remain unresolved.">
+<meta property="og:title" content="Psoriasis RNA at week 12 after starting secukinumab · Synthory">
+<meta property="og:description" content="Week-12 signed fractions differed in both groups. The placebo-adjusted difference in changes was −0.011 log₂ units (95% CI −0.590 to +0.568). Persistent immune activation and recovery rates remain unresolved.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Psoriasis RNA at week 12 after starting secukinumab · Synthory">
+<meta name="twitter:description" content="Week-12 signed fractions differed in both groups. The placebo-adjusted difference in changes was −0.011 log₂ units (95% CI −0.590 to +0.568). Persistent immune activation and recovery rates remain unresolved.">
 <style>
 :root{--ink:#202d27;--quiet:#52615b;--green:#215f50;--rust:#994125;--hair:#cbd2c9;--paper:#f8f7f1;--soft:#e9efe9}
 *{box-sizing:border-box}html{scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.59 Arial,sans-serif}
@@ -70,14 +75,14 @@ dialog .num,dialog .series,dialog .note{font-size:16px}
 <header><strong>Synthory</strong><a href="https://github.com/synthoryai/s08-psoriasis-rna">View on GitHub ↗</a></header>
 <main>
 <div class="eyebrow">Research note · Dermatology · Treatment comparison · S08</div>
-<h1>Psoriasis RNA changes after secukinumab</h1>
-<p class="intro">At week 12 the treated groups’ mean immune scores were above their baseline nonlesional reference and proliferation scores were below it. The placebo comparison left the difference in narrowing uncertain.</p>
+<h1>Psoriasis RNA at week 12 after starting secukinumab</h1>
+<p class="intro">At week 12, the immune and proliferation RNA scores retained different signed fractions of their original gaps in both treated groups. Persistent immune activation and different recovery rates remain unresolved.</p>
 <nav aria-label="Article sections"><a href="#results">Estimates</a><a href="#checks">Sensitivity analyses</a><a href="#methods">Methods</a><a href="#reproduce">Reproduce</a><a href="#sources">Sources</a></nav>
 <section class="abstract"><h2>Abstract</h2>
 <p><strong>Question</strong>At the visit labelled week 12, did the two scores retain different signed fractions of their starting gaps? Did the magnitudes of those group-level fractions differ when we ignored the sign?</p>
 <p><strong>Methods</strong>The original analysis measured the fraction of the baseline lesion gap remaining in 14 <a href="https://pubmed.ncbi.nlm.nih.gov/31622687/">Aarhus</a> and 36 <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S</a> participants on treatment. A secondary analysis used both arms of <a href="https://pubmed.ncbi.nlm.nih.gov/36690571/">ObePso-S</a>, with contemporaneous nonlesional skin at both visits.</p>
-<p><strong>Results</strong>The signed fractions differed by +74.7 percentage points in Aarhus (99.17% CI +23.8 to +113.9) and +59.1 in ObePso-S (+27.5 to +105.0). Among 33 secukinumab and 22 placebo participants with complete public arrays, the treatment contrasts were −0.835 log₂ units for immune RNA and −0.824 for proliferation. Their difference was −0.011 (95% CI −0.590 to +0.568).</p>
-<p><strong>Conclusion</strong>The signed fractional difference recurred. Neither the magnitude comparison nor the placebo comparison established preferential narrowing. The interval also allows meaningful differences in either direction.</p></section>
+<p><strong>Results</strong>The signed fractions differed by +74.7 percentage points in Aarhus (99.17% CI +23.8 to +113.9) and +59.1 in ObePso-S (+27.5 to +105.0). In Aarhus the immune fraction was +36.1% (nominal 95% CI −11.7% to +67.7%). CXCL10 accounted for 77.6% of the baseline immune gap there. Among 33 secukinumab and 22 placebo participants with complete public arrays, the treatment contrasts were −0.835 log₂ units for immune RNA and −0.824 for proliferation. Their difference was −0.011 (95% CI −0.590 to +0.568).</p>
+<p><strong>Conclusion</strong>The signed fractional difference recurred. Neither the magnitude comparison nor the placebo comparison established preferential narrowing. The bulk RNA score cannot identify which cells produced the signal.</p></section>
 <div class="links"><a href="estimates.csv">Estimates · CSV</a><a href="evidence.json">Results · JSON</a><a href="https://github.com/synthoryai/s08-psoriasis-rna/actions">Reproduction runs ↗</a></div>
 <section id="results"><h2>Two ways to measure change</h2>
 <p>A lesion gap is the difference between lesional and nonlesional skin in a participant. A positive signed fraction means a score remained above the original nonlesional reference. A negative fraction means it crossed below that reference.</p>
@@ -95,9 +100,9 @@ dialog .num,dialog .series,dialog .note{font-size:16px}
 <section id="checks"><h2>What changes the answer?</h2>
 <aside><h3>Holding the participants fixed</h3>
 <p>In the treated ObePso-S group, the signed contrast changed from +59.08 points in 36 people to +56.31 after restricting the original normalized data to 33. Normalizing the four-array sample sets together gave +56.04 for the same 33. Changing only the reference to week-12 nonlesional skin then reduced the contrast to +33.85.</p>
-<p>With that reference, placebo gave −1.01 points. The exploratory difference between arms was +34.86 points (95% CI −10.74 to +97.97). The treated baseline gaps averaged 1.342 and 0.845 log₂ units. Similar additive changes can leave different fractions when the starting gaps differ.</p></aside>
+<p>With that reference, placebo gave −1.01 points. The exploratory difference between arms was +34.86 points (95% CI −10.74 to +97.97). The treated baseline gaps averaged 1.342 and 0.845 log₂ units. Similar additive changes can leave different fractions when the starting gaps differ. This exploratory check uses results already examined and leaves the original signed-fraction decision unchanged.</p></aside>
 <h3>Dependence on CXCL10</h3>
-<p>CXCL10 accounted for 77.6% of the mean baseline immune gap in Aarhus and 57.3% in ObePso-S. Removing it in Aarhus gave 1,233 of 100,000 bootstrap draws with a nonpositive denominator and failed the baseline requirement. The three-gene average cannot isolate T-cell activation. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11809098/">Keratinocytes can also express CXCL10</a>.</p>
+<p>CXCL10 accounted for 77.6% of the mean baseline immune gap in Aarhus and 57.3% in ObePso-S. Removing it in Aarhus gave 1,233 of 100,000 bootstrap draws with a nonpositive denominator and failed the baseline requirement. The three-gene average cannot isolate T-cell activation or identify the cellular source of CXCL10. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11809098/">Keratinocytes can also express CXCL10</a>.</p>
 <p>Exploratory omission of CXCL10 from the placebo comparison moved the difference to +0.681 log₂ units. The interval accounting for six gene omissions was −0.150 to +1.511 (nominal p = 0.028, adjusted p = 0.168). This check assesses sensitivity to score composition.</p>
 <h3>Dependence on participants and processing</h3>
 <p>Leaving out one treated participant at a time kept every signed contrast positive. The lower limit fell to +15 points or less in 6 of 14 Aarhus omissions and none of 36 ObePso-S omissions. This post hoc check shows that the original threshold decision is less stable in the smaller study.</p>
